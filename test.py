@@ -1,11 +1,6 @@
 def find_common_elements(list1, list2):
-    common = []
-
-    for i in list1:
-        for j in list2:
-            if i == j:
-                common.append(i)
-
+    set2 = set(list2)
+    common = [x for x in list1 if x in set2]
     return common
 
 print(find_common_elements(
